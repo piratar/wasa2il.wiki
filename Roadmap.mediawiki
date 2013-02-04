@@ -1,8 +1,6 @@
 == Priority features ==
-# Change proposals
-#* @tomage has started doing this, but it's incomplete.
-# Discussion groups (forums)
-#* @smari has started this.
+# Change proposals (@tomage has started doing this, but it's incomplete.)
+# Discussion groups (forums) (@smari has started this.)
 # Voting lists
 # Subpolities
 # Delegations
