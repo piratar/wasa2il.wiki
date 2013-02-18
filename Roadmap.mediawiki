@@ -1,8 +1,5 @@
 == Priority features ==
 # Change proposals (@tomage has started doing this, but it's incomplete.)
-# <s>Discussion groups (forums) (@smari has started this.)</s>
-# <s>Voting lists</s>
-# Priority voting on Elections
-# STV/IRV/IIRV vote calculations on Elections
+# STV/IRV/IIRV vote calculations on Elections (@smari)
 # Subpolities
 # Delegations
