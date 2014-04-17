@@ -4,4 +4,4 @@ Will try more when I get home, also.
 
 Do you know of any direct democracy projects involved that are ON github?
 
-Ed Che!
+Ed Che! http://github.com/em-che
