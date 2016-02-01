@@ -1,6 +1,3 @@
-
-
-## Installation
 You can run it locally, on a virtual machine or using Docker.
 
 ### Local setup
