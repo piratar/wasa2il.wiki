@@ -18,10 +18,18 @@ You can run it locally, on a virtual machine or using Docker.
 
 3. Build it by issuing:   `docker-compose up`
 
-4. Then migrate the database: (you might need to run it twice)
+4. Then migrate the database: (you might need to run it **twice**)
  
     `docker-compose run wasaweb python manage.py migrate`
 
 5. You also might need to create a superuser
 
   `docker-compose run wasaweb python manage.py createsuperuser `
+
+6. If you want some test data to be created for you:
+
+  `docker-compose run wasaweb python manage.py loaddata default_data/dump.json`
+
+  default superuser pirate:pirate
+
+  users u1:asdf & u2:asdf
