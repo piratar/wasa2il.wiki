@@ -1,4 +1,15 @@
-You can run it locally, on a virtual machine or using Docker.
+There are multiple ways of running this software
+
+### Virtual environment - ( Recommended )
+
+1. Create a virtual environment ( You might need to install `virtualenv` ) 
+
+  `virtualenv venv`
+
+2. Install django and requirements
+
+  `venv/bin/python initial_setup.py --venv`
+
 
 ### Local setup
 1. Install Python. You will need pip installed which is included by default in Python versions 2.7.9
@@ -9,7 +20,7 @@ You can run it locally, on a virtual machine or using Docker.
 3. In a command line, run the script initial_setup.py, which should guide you through the rest of the process.
 
 
-### Docker setup
+### Docker compose ( This is a work in progress )
 1. Install docker and docker-compose
 
 2. Create a `local_settings.py` from our template `local_settings.py-mysql-docker`
