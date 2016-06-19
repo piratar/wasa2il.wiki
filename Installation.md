@@ -6,6 +6,10 @@ There are multiple ways of running this software
 
   `virtualenv venv`
 
+2. Activate the virtual environment
+
+  `source venv/bin/activate`
+
 2. Install django and requirements
 
   `venv/bin/python initial_setup.py --venv`
