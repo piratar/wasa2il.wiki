@@ -18,6 +18,10 @@ There are multiple ways of running this software
 
   `manage.py load_fake_data --full --reset`
 
+4. Start server
+
+  `venv/bin/python manage.py runserver 0.0.0.0:8000`
+
 ### Local setup
 1. Install Python. You will need pip installed which is included by default in Python versions 2.7.9
 
