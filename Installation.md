@@ -14,6 +14,9 @@ There are multiple ways of running this software
 
   `venv/bin/python initial_setup.py --venv`
 
+3. Optional: For more fake data run:
+
+  `manage.py load_fake_data --full --reset`
 
 ### Local setup
 1. Install Python. You will need pip installed which is included by default in Python versions 2.7.9
