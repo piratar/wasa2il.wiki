@@ -21,7 +21,7 @@ An example of the common case, recounting after one or more candidates have with
 
     $ python core/elections.py \
         -e quitter1 -e quitter2 \
-        count schulze test_data/condorcet_cycle.json
+        count schulze /path/to/ballot/data.json
     ...
 
 ### Supported counting methods
