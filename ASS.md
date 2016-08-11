@@ -62,6 +62,10 @@ Hver kosning hefur sína eigin vefsíðu þar sem frambjóðendur birtast jafnó
 
 Það er ekki hægt í dag. Kannski seinna!
 
+Hægt er að ná fram svipuðum áhrifum með því að raða öllum öðrum frambjóðendum á kjörseðilinn og sleppa bara þeim sem þú vildir strika yfir.
+
+Þetta hefur hinsvegar þann ókost að þá er verið að kjósa stóran hóp fólks sem þú kannski hefur enga raunverulega skoðun á. Til að taka farsakennt dæmi um af hverju það gæti verið varhugavert: þú vildir "strika yfir" Stalín, en til þess greiddirðu Hitler atkvæði (af því að þú vissir ekkert um hann). Þá hefði kannski verið betra að sleppa þessu alveg?
+
 
 ### Um talningu og úrslit
 
