@@ -24,13 +24,13 @@ Allir Píratar geta skráð sig í kosningakerfið hvenær sem er. Kosningakerfi
 
 Flestar kosningar birtast á forsíðu Pírata. Í einhverjum tilfellum kann að vera að kosning sé einungis sýnileg í "undirþingi", en þá þarf að smella á orðið "Píratar" efst til vinstri á síðunni og velja svo rétt þing úr listanum.
 
-Athugaðu að ef kosning er ekki hafin, þá geturðu séð lista yfir þá sem hafa tilkynnt framboð sitt, án þess að geta greitt atkvæði. Upphaf kosninganna kemur þá fram efst á síðunni.
+Athugaðu að ef atkvæðagreiðsla er ekki hafin, þá geturðu séð lista yfir þá sem hafa tilkynnt framboð sitt, án þess að geta greitt atkvæði. Upphaf atkvæðagreiðslu kemur þá fram efst á síðunni.
 
 #### Hvernig á ég að kjósa? Hversu marga?
 
-Þú ræður hve marga þú kýst!
+Þú ræður hve marga þú kýst.
 
-Kjörseðill með einum aðila er fullgildur, sem og kjörseðill þar sem öllum frambjóðendum er raðað. Og allt þar á milli.
+Kjörseðill með einum aðila er fullgildur, sem og kjörseðill þar sem öllum frambjóðendum er raðað. Og allt þar á milli!
 
 Mælt er með því að þú kjósir eins marga og þú hefur skoðun á og vilt sjá gegna embætti, raðað í forgangsröð þar sem uppáhalds frambjóðendur þínir eru efstir á listanum. Ekki er ráðlagt að raða fólki handahófskennt eða eftir einhverju "kerfi", kosningin gefur bestu útkomu ef þú kýst bara þá sem þú hefur raunverulega skoðun á.
 
@@ -46,13 +46,13 @@ Til að breyta röð frambjóðenda sem komnir eru á kjörseðilinn skal nota �
 
 #### Hvers vegna birtast ekki allir frambjóðendur á kjörseðlinum?
 
-Ef kosningarsíðan er skoðuð áður en eiginleg kosning er hafin, þá getur verið að sumir frambjóðendur eigi eftir að skrá sig inn og tilkynna framboð sitt. Þetta getur gerst þó að viðkomandi sé búin/n að tilkynna framboð á öðrum vettvangi, kerfi Pírata eru ekki öll samtengd og samkeyrð jafnóðum.
+Ef kosningarsíðan er skoðuð áður en atkvæðagreiðsla er hafin, þá getur verið að sumir frambjóðendur eigi eftir að skrá sig inn og tilkynna framboð sín. Þetta getur gerst þó að viðkomandi sé búin/n að tilkynna framboð á öðrum vettvangi, kerfi Pírata eru ekki öll samtengd og samkeyrð jafnóðum.
 
 Ef frambjóðanda vantar eftir að kosning er hafin, þá má vera að viðkomandi hafi dregið framboð sitt tilbaka.
 
 #### Get ég fylgst með kosningum á meðan á þeim standa?
 
-Hver kosning hefur sína eigin vefsíðu þar sem frambjóðendur birtast jafnóðum og þeir gefa kost á sér, og sjá má tölur sem segja til um hve mörg atkvæði hafi verið greidd. Með því að endurhlaða (e. reload) síðuna má sjá nýjar tölur hverju sinni.
+Hver kosning hefur sína eigin vefsíðu þar sem frambjóðendur birtast jafnóðum og þeir gefa kost á sér, og sjá má tölur sem segja til um hve mörg atkvæði hafi verið greidd. Með því að endurhlaða síðuna (e. reload) má sjá nýjar tölur hverju sinni.
 
 #### Hvar lenda þeir á kosningaseðilinum sem ég kýs ekki?
 
@@ -67,7 +67,7 @@ Hver kosning hefur sína eigin vefsíðu þar sem frambjóðendur birtast jafnó
 
 #### Hvernig eru atkvæðin talin?
 
-Að kosningu lokinni eru atkvæðin talin sjálfvirkt af kosningakerfinu og bráðabirgðaniðurstaða kynnt á síðu kosningarinnar um leið og því er lokið. Niðurstaðan er birt með fyrirvara, því ef frambjóðendur hafa dregið framboð sitt til baka meðan á kosningum stóð eða vilja færa sig neðar á lista þá getur þurft að endurtelja eða umraða listanum áður en lokaniðurstaða fæst.
+Að kosningu lokinni eru atkvæðin talin sjálfvirkt af kosningakerfinu og bráðabirgðaniðurstaða birtar á síðu kosningarinnar um leið og talningu er lokið. Niðurstaðan er birt með fyrirvara, því ef frambjóðendur hafa dregið framboð sitt til baka meðan á kosningum stóð eða vilja færa sig neðar á lista þá getur þurft að endurtelja eða umraða listanum áður en lokaniðurstaða fæst.
 
 Við talninguna sjálfa, notast listakosningar Pírata við svokallaða Schulze aðferð. Lesa má um [Schulze á Wikipedia](https://en.wikipedia.org/wiki/Schulze_method), en Andrés Helgi Valgarðsson skrifaði eftirfarandi lýsingu á aðferðinni:
 
@@ -78,11 +78,13 @@ Við talninguna sjálfa, notast listakosningar Pírata við svokallaða Schulze 
 > alveg óraðaðir. Svo síðasti maður sem þú raðar (þó það væri í 90. sæti) telst líka sigra alla sem þú raðar ekki.
 > Svo ef það er einhver sem er þér sérstaklega ólystugur, þá er betra að sleppa því að raða þeim en að setja þá í
 > neðsta raðaða sæti. Alveg eins, ef þú þekkir einhvern sérstaklega vel og vilt setja þá ofarlega, þá skemmir það
->  ekki fyrir öðrum sem þú raðar ofarlega, nema akkúrat þegar verið er að bera þau saman við þann sem þú settir efst.
+> ekki fyrir öðrum sem þú raðar ofarlega, nema akkúrat þegar verið er að bera þau saman við þann sem þú settir efst.
 
 #### Þarf ekki að staðfesta kosningarnar og af hverju ekki?
 
-Þetta fer eftir lögum Pírata og aðildarfélaga. Margar kosningar þarfnast ekki staðfestingar, en þó virðist vera að skapast hefð fyrir því að staðfesta lista með ályktun sem kosið er um í kosningakerfinu nokkrum dögum eftir að prófkjöri lýkur. Ef þetta fyrirkomulag reynist vel er líklegt að það verði bundið í lög með lagabreytingu í framtíðinni.
+Þetta fer eftir lögum Pírata og aðildarfélaga.
+
+Margar kosningar þarfnast ekki staðfestingar, en þó virðist vera að skapast hefð fyrir því að staðfesta lista með ályktun sem kosið er um í kosningakerfinu nokkrum dögum eftir að prófkjöri lýkur. Ef þetta fyrirkomulag reynist vel er líklegt að það verði bundið í lög með lagabreytingu í framtíðinni.
 
 
 ### Öryggi og nafnleynd
@@ -97,11 +99,19 @@ Hægt er að "endurstilla lykilorð", með því að gefa upp netfangið sem var
 
 #### Geta aðrir séð hvað ég kýs?
 
-Kosningakerfið sýnir engum nema þér atkvæði þitt, nema þú gefir fólki upp notendanafn þitt og lykilorð.
+Kosningakerfið sýnir engum nema þér atkvæði þitt - nema þú gefir öðrum upp notendanafn þitt og lykilorð!
 
-Meðan á kosningu stendur, er atkvæði þitt geymt í gagnagrunni og er hægt að rekja það til þín. Um leið og kosningu lýkur og talning hefst er þessi tenging rofin og atkvæið gert nafnlaust.
+Það er því mikilvægt er að muna að skrá sig út úr kosningakerfinu, til að tryggja nafnleynd atkvæðisins.
+
+Meðan á kosningu stendur, er atkvæði þitt geymt í gagnagrunni og er hægt að rekja það til þín. Þetta er nauðsynlegt til að þú getir skoðað atkvæðið og breytt því fram að lokum kosninganna. Um leið og atkvæðagreiðslu lýkur og talning hefst er þessi tenging rofin og atkvæðið gert nafnlaust.
 
 Kerfisstjóri kosningakerfisins getur í neyð flett upp gögnum í gagnagrunni, þar með talin atkvæði í yfirstandandi kosningum. Kerfisstjórar kosningakerfisins hafa allir skrifað undir trúnaðaryfirlýsingu og það þætti verulegur trúnaðarbrestur er kerfisstjóri myndi skoða kjörgögn í neinum tilgangi öðrum en að laga bilanir í kerfinu sem gætu ógilt kosninguna.
+
+#### Get ég skoðað kjörseðlana að kosningum loknum?
+
+Hrá kjörgögn (atkvæði) eru geymd nafnlaust, til að hægt sé að endurtelja ef þess þarf, en einungis kerfisstjóri hefur aðgang að þessum gögnum í dag. Skiptar skoðanir eru milli félagsmanna um hvort birta ætti nafnlausa kjörseðla að kosningum loknum.
+
+Slík birting myndi veita kerfjisstjóra nokkuð aðhald og myndi auðvelda ítarlegri greiningu atkvæðanna, en hefur þann ókost að þá veikist nafnleynd kosninganna að því leyti að kjósendur munu geta sannað fyrir öðrum hvernig þeir kusu, sem aftur býður hættunni heim hvað varðar kúgun og mútur. Félagsmenn eiga eftir að taka afstöðu til þess hvort þeir telja vega þyngra, en meðan ákvörðun liggur fyrir verður farið með kjörgögnin sem trúnaðarmál og einungis þeir sem hafa skrifað undir trúnaðaryfirlýsingu og hafa brýna þörf munu fá aðgang að þeim.
 
 #### Hverjir hafa aðgang að kerfinu?
 
