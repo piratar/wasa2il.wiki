@@ -76,7 +76,7 @@ Counting using the condorcet method should however correctly return no results:
 
 To break the cycle, we can try omitting one candidate:   
 
-    python core/elections.py -e Bjorn count condorcet test_data/condorcet_cycle.json 
+    $ python core/elections.py -e Bjorn count condorcet test_data/condorcet_cycle.json 
     Voting system:
             Condorcet (condorcet)
     
