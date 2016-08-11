@@ -115,9 +115,9 @@ Slík birting myndi veita kerfjisstjóra nokkuð aðhald og myndi auðvelda íta
 
 #### Hverjir hafa aðgang að kerfinu?
 
-Meðan á prófkjörum stendur er aðgangur að gagnagrunni kerfisins takmarkaður við þá kerfisstjóra sem ekki eru í framboði. Í prófkjörunum 2016, var þetta einungis forritarinn Bjarni Rúnar Einarsson.
+Meðan á prófkjörum stendur er aðgangur að gagnagrunni kerfisins takmarkaður við þá kerfisstjóra sem ekki eru í framboði. Í prófkjörunum 2016, var þetta einungis forritarinn Bjarni Rúnar Einarsson. Aðgangur að gagnagrunnsvélinni er takmörkuð með bæði SSH dulritun og lista yfir hvaða IP tölur mega tengjast vélinni beint.
 
-Valdir fulltrúar framkvæmdaráðs og framkvæmdastjóri Pírata hafa takmarkaðan aðgang að kerfinu, sem dugir til að breyta lýsingum og dagsetningum og greiða úr algengustu vandræðum fólks við að skrá sig inn og nýta kosningarétt sinn. Þau hafa engan aðgang að kjörseðlum eða gagnagrunninum sjálfum.
+Valdir fulltrúar framkvæmdaráðs (ritari og formaður), sem og framkvæmdastjóri Pírata hafa takmarkaðan aðgang að kerfinu. Aðgangur þeirra dugir til að breyta lýsingum og dagsetningum og greiða úr algengustu vandræðum fólks við að skrá sig inn og nýta kosningarétt sinn, en þau hafa engan aðgang að kjörseðlum eða gagnagrunninum sjálfum. Kerfið heldur sjálfkrafa skrá með sögu breytinga sem unnar eru með þessum aðgangi.
 
 #### Eru til afrit af kosningagrunninum? Hverjir hafa aðgang að þeim?
 
