@@ -103,7 +103,7 @@ Kosningakerfið sýnir engum nema þér atkvæði þitt - nema þú gefir öðru
 
 Það er því mikilvægt er að muna að skrá sig út úr kosningakerfinu, til að tryggja nafnleynd atkvæðisins.
 
-Meðan á kosningu stendur, er atkvæði þitt geymt í gagnagrunni og er hægt að rekja það til þín. Þetta er nauðsynlegt til að þú getir skoðað atkvæðið og breytt því fram að lokum kosninganna. Um leið og atkvæðagreiðslu lýkur og talning hefst er þessi tenging rofin og atkvæðið gert nafnlaust.
+Meðan á kosningu stendur, er atkvæði þitt geymt í gagnagrunni og er tæknilega mögulegt að rekja það til þín. Þetta er nauðsynlegt til að þú getir skoðað atkvæðið og breytt því fram að lokum kosninganna. Um leið og atkvæðagreiðslu lýkur og talning hefst er þessi tenging rofin og atkvæðið gert nafnlaust.
 
 Kerfisstjóri kosningakerfisins getur í neyð flett upp gögnum í gagnagrunni, þar með talin atkvæði í yfirstandandi kosningum. Kerfisstjórar kosningakerfisins hafa allir skrifað undir trúnaðaryfirlýsingu og það þætti verulegur trúnaðarbrestur er kerfisstjóri myndi skoða kjörgögn í neinum tilgangi öðrum en að laga bilanir í kerfinu sem gætu ógilt kosninguna.
 
