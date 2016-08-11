@@ -3,8 +3,8 @@
 ## The Default Election Process
 
 1. Users can announce their candidacy up to a certain date/time
-2. At another date/time, elections begin
-3. At the final date/time, elections end
+2. At another date/time, voting begins and users submit sorted lists of candidates
+3. At the final date/time, voting ends
 4. Someone (an admin or a cron job) invokes `manage.py processelections`:
    1. `core.models.Elections.process` is invoked
    2. An instance of `core.elections.BallotCounter` counts the votes
