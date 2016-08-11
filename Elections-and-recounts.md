@@ -24,14 +24,32 @@ An example of the common case, recounting after one or more candidates have with
         count schulze test_data/condorcet_cycle.json
     ...
 
+### Supported counting methods
+
+At the time of writing, elections.py supports the following voting systems: `schulze`, `stcom`, `condorcet`, `stv1`, ..., `stv5`, `stv10`
+
+Most of these are standard counting methods that you can read about on Wikipedia or elsewhere. The exception is the `stcom` method: it implements the Icelandic pirate party steering committee election system; currently a combination of schulze and plain condorcet (to verify whether the chairperson is unambiguously elected).
+
 ### More election.py examples
 
-    $ python core/elections.py
+The built-in help is likely to be more current than this document:
+
+    $ python core/elections.py --help
     usage: elections.py [-h] [-e EXCLUDE] [--keep-gaps]
                         operation system filenames [filenames ...]
-    elections.py: error: too few arguments
+    
+    positional arguments:
+      operation             Operation to perform (count)
+      system                Counting system to use (schulze, stv5, ...)
+      filenames             Ballot files to read
 
-We can use the included test-data to verify that Schulze will somewhat arbitrarily break condorcet ties; if you run this a few times you'll get different results each time.
+    optional arguments:
+      -h, --help            show this help message and exit
+      -e EXCLUDE, --exclude EXCLUDE
+                            Candidate(s) to exclude when counting
+      --keep-gaps           Preserve gaps if ballots are not sequential
+
+We can use the included test-data to verify that Schulze will arbitrarily break Condorcet ties/cycles; if you run this a few times you'll get different results each time.
 
     $ python core/elections.py count schulze test_data/condorcet_cycle.json 
     Voting system:
@@ -55,6 +73,7 @@ Counting using the condorcet method should however correctly return no results:
     
     Results:
     
+
 To break the cycle, we can try omitting one candidate:   
 
     python core/elections.py -e Bjorn count condorcet test_data/condorcet_cycle.json 
@@ -66,3 +85,5 @@ To break the cycle, we can try omitting one candidate:
     
     Results:
             Bjarni
+
+Hooray!
