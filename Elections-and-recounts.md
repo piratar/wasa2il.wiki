@@ -1,4 +1,4 @@
-As of August 2016...
+(This page is current as of August 2016)
 
 ## The Default Election Process
 
@@ -15,7 +15,7 @@ As of August 2016...
 
 ## Manual recounts
 
-The file `core/elections.py` can be invoked as a stand-alone tool and has no Django dependencies. It can be used to recount ballots from a JSON file using different algorithms, and/or omitting certain candidates.
+The file [`core/elections.py`](../blob/master/core/elections.py) can be invoked as a stand-alone tool and has no Django dependencies. It can be used to recount ballots from a JSON file using different algorithms, and/or omitting certain candidates.
 
 An example of the common case, recounting after one or more candidates have withdrawn from the election:
 
