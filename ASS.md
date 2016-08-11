@@ -111,7 +111,7 @@ Kerfisstjóri kosningakerfisins getur í neyð flett upp gögnum í gagnagrunni,
 
 Hrá kjörgögn (atkvæði) eru geymd nafnlaust, til að hægt sé að endurtelja ef þess þarf, en einungis kerfisstjóri hefur aðgang að þessum gögnum í dag. Skiptar skoðanir eru milli félagsmanna um hvort birta ætti nafnlausa kjörseðla að kosningum loknum.
 
-Slík birting myndi veita kerfjisstjóra nokkuð aðhald og myndi auðvelda ítarlegri greiningu atkvæðanna, en hefur þann ókost að þá veikist nafnleynd kosninganna að því leyti að kjósendur munu geta sannað fyrir öðrum hvernig þeir kusu, sem aftur býður hættunni heim hvað varðar kúgun og mútur. Félagsmenn eiga eftir að taka afstöðu til þess hvort þeir telja vega þyngra, en meðan ákvörðun liggur fyrir verður farið með kjörgögnin sem trúnaðarmál og einungis þeir sem hafa skrifað undir trúnaðaryfirlýsingu og hafa brýna þörf munu fá aðgang að þeim.
+Slík birting myndi veita kerfjisstjóra nokkuð aðhald og myndi auðvelda ítarlegri greiningu atkvæðanna, en hefur þann ókost að þá veikist nafnleynd kosninganna að því leyti að kjósendur munu geta sannað fyrir öðrum hvernig þeir kusu, sem aftur býður hættunni heim hvað varðar kúgun og mútur. Félagsmenn eiga eftir að taka afstöðu til þess hvort þeir telja vega þyngra, en þar til ákvörðun liggur fyrir verður farið með kjörgögnin sem trúnaðarmál og einungis þeir sem hafa skrifað undir trúnaðaryfirlýsingu og hafa brýna þörf munu fá aðgang að þeim.
 
 #### Hverjir hafa aðgang að kerfinu?
 
