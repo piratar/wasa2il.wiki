@@ -87,3 +87,12 @@ To break the cycle, we can try omitting one candidate:
             Bjarni
 
 Hooray!
+
+
+## Miscellania
+
+- If you're not sure what cron-jobs exist, try this: `crontab -l`
+
+- Since during elections, the wasa2il database contains non-anonymized ballots, we recommend using a backup system which prevents admins from easily accessing old data. This prevents after-the-fact attacks on voter privacy. [This is what the Icelandic pirates use](https://github.com/piratar/backup-scripts).
+
+- The schulze method should tolerate candidates withdrawing from an election right in the middle. It's unclear whether the same can be said about other counting methods supported by wasa2il, further research is needed before implementing a user-friendly "instant withdraw" feature.
