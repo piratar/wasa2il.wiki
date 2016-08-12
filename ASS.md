@@ -1,13 +1,15 @@
 # Algengum Spurningum Svarað
 
-Hér eru fyrstu drög að svörum við algengustu spurningum um kosningakerf íslensku Píratanna. Til bráðabirgða er þessi texti hýstur á sama stað og kóði kosningakerfisins, en væntanlega verður hann fluttur í betra heimili þegar fram líða stundir.
+Hér eru fyrstu drög að svörum við algengustu spurningum um [kosningakerfi íslensku Píratanna](https://x.piratar.is/). Til bráðabirgða er þessi texti hýstur á sama stað og kóði kosningakerfisins, en væntanlega verður hann fluttur í betra heimili þegar fram líða stundir.
 
 
 ## Um kosningarétt
 
 #### Er ég með kosningarétt?
 
-Kosningaréttur í prófkjörum Pírata fer yfirleitt eftir lögheimili og hve langt er síðan þú skráðir þig í félagið. Þú þarft að vera búsett/ur í réttu kjördæmi og hafa verið skráður í Pírata í að minnsta kosti 30 daga. Kosningaréttur í málefnakosningum lýtur öðrum lögmálum.
+Kosningaréttur í prófkjörum Pírata fer yfirleitt eftir lögheimili og hve langt er síðan þú skráðir þig í félagið. Þú þarft að vera búsett/ur í réttu kjördæmi og hafa verið skráður í Pírata í að minnsta kosti 30 daga.
+
+Kosningaréttur í málefnakosningum lýtur öðrum lögmálum, þar fer rétturinn yfirleitt eftir því hvort þú ert skráður í rétt aðildarfélag.
 
 #### Ég er ekki skráð/ur í kosningakerfið, er ég þá ekki með kosningarétt?
 
@@ -15,14 +17,14 @@ Allir Píratar geta skráð sig í kosningakerfið hvenær sem er. Kosningakerfi
 
 #### Ég bý erlendis, er ég þá ekki með kosningarétt?
 
-Þú hefur kosningarétt í því kjördæmi þar sem þú síðast áttir lögheimili á Íslandi. Til að nýta þér þann rétt þarftu að hafa samband við kjörstjórn, framkvæmdaráð eða framkvæmdastjóra (verkaskipting er mismunandi eftir kosningum).
+Þú hefur kosningarétt (í prófkjörum) í því kjördæmi þar sem þú síðast áttir lögheimili á Íslandi. Til að nýta þér þann rétt þarftu að hafa samband við kjörstjórn, framkvæmdaráð eða framkvæmdastjóra (verkaskipting er mismunandi eftir kosningum).
 
 
 ## Kjörseðill og kosningar
 
 #### Þegar ég er búin/nn að skrá mig inn í kosningakerfið, hvert fer ég þá til að kjósa?
 
-Flestar kosningar birtast á forsíðu Pírata. Í einhverjum tilfellum kann að vera að kosning sé einungis sýnileg í "undirþingi", en þá þarf að smella á orðið "Píratar" efst til vinstri á síðunni og velja svo rétt þing úr listanum.
+Flestar kosningar birtast á forsíðu [kosningakerfisins á x.piratar.is](https://x.piratar.is/). Í einhverjum tilfellum kann að vera að kosning sé einungis sýnileg í "undirþingi", en þá þarf að smella á orðið "Píratar" efst til vinstri á síðunni og velja svo rétt þing úr listanum.
 
 Athugaðu að ef atkvæðagreiðsla er ekki hafin, þá geturðu séð lista yfir þá sem hafa tilkynnt framboð sitt, án þess að geta greitt atkvæði. Upphaf atkvæðagreiðslu kemur þá fram efst á síðunni.
 
