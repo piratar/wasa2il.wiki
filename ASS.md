@@ -1,9 +1,9 @@
-_(ASS = FAQ in Icelandic ;-) ...)_
+# Algengum Spurningum Svarað
 
-Hér er uppkast að ASS (Algengar Spurningar og Svör) fyrir notkun íslensku Píratanna wasa2il. Væntanlega verður þessi texti fluttur í betra heimili þegar fram líða stundir.
+Hér eru fyrstu drög að svörum við algengustu spurningum um kosningakerf íslensku Píratanna. Til bráðabirgða er þessi texti hýstur á sama stað og kóði kosningakerfisins, en væntanlega verður hann fluttur í betra heimili þegar fram líða stundir.
 
 
-### Um kosningarétt
+## Um kosningarétt
 
 #### Er ég með kosningarétt?
 
@@ -18,7 +18,7 @@ Allir Píratar geta skráð sig í kosningakerfið hvenær sem er. Kosningakerfi
 Þú hefur kosningarétt í því kjördæmi þar sem þú síðast áttir lögheimili á Íslandi. Til að nýta þér þann rétt þarftu að hafa samband við kjörstjórn, framkvæmdaráð eða framkvæmdastjóra (verkaskipting er mismunandi eftir kosningum).
 
 
-### Kjörseðill og kosningar
+## Kjörseðill og kosningar
 
 #### Þegar ég er búin/nn að skrá mig inn í kosningakerfið, hvert fer ég þá til að kjósa?
 
@@ -67,7 +67,7 @@ Hægt er að ná fram svipuðum áhrifum með því að raða öllum öðrum fra
 Þetta hefur hinsvegar þann ókost að þá er verið að kjósa stóran hóp fólks sem þú kannski hefur enga raunverulega skoðun á. Til að taka farsakennt dæmi um af hverju það gæti verið varhugavert: þú vildir "strika yfir" Stalín, en til þess greiddirðu Hitler atkvæði (af því að þú vissir ekkert um hann). Þá hefði kannski verið betra að sleppa þessu alveg?
 
 
-### Um talningu og úrslit
+## Um talningu og úrslit
 
 #### Hvernig eru atkvæðin talin?
 
@@ -91,7 +91,7 @@ Við talninguna sjálfa, notast listakosningar Pírata við svokallaða Schulze 
 Margar kosningar þarfnast ekki staðfestingar, en þó virðist vera að skapast hefð fyrir því að staðfesta lista með ályktun sem kosið er um í kosningakerfinu nokkrum dögum eftir að prófkjöri lýkur. Ef þetta fyrirkomulag reynist vel er líklegt að það verði bundið í lög með lagabreytingu í framtíðinni.
 
 
-### Öryggi og nafnleynd
+## Öryggi og nafnleynd
 
 #### Hvað ef maður gleymir notendanafinu sínu?
 
