@@ -24,6 +24,13 @@ An example of the common case, recounting after one or more candidates have with
         count schulze /path/to/ballot/data.json
     ...
 
+The list of usernames can be converted into a more human-readable list of real names, by using the `manage.py lookup_usernames` command:
+
+    $ manage.py lookup_usernames user1, user2, user3
+    ...
+
+(Commas will be ignored, to facilitate copy-pasting directly from the `elections.py` output into the lookup tool)
+
 ### Supported counting methods
 
 At the time of writing, elections.py supports the following voting systems: `schulze`, `stcom`, `condorcet`, `stv1`, ..., `stv5`, `stv10`
