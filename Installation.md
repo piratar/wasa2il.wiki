@@ -26,7 +26,7 @@ There are multiple ways of running this software
 1. Install Python. You will need pip installed which is included by default in Python versions 2.7.9
 
 2. Clone the Wasa2il Git project:
-`git clone https://github.com/piratar/wasa2il`
+`git clone https://gitlab.com/piratar/wasa2il`
 
 3. In a command line, run the script initial_setup.py, which should guide you through the rest of the process.
 
