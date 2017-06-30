@@ -55,3 +55,26 @@ There are multiple ways of running this software
   default superuser pirate:pirate
 
   users u1:asdf & u2:asdf
+
+
+### Docker (without compose)
+    docker build -t piratar/wasa2il .
+    docker run --name wasa2il-dev-container -p 8000:8000 -it piratar/wasa2il
+
+The first command builds a new docker image and gives it the name `piratar/wasa2il`
+The second command starts a new docker container based of the latest version
+of the `piaratar/wasa2il` image, forwards port 8000 of the docker host to the
+same port on the docker container, and names it `wasa2il-dev-container`.  The
+Docker CMD command runs `initial_setup.py` so when running the container for
+the first time you will be prompted for username, e-mail and password.
+
+Since the sqlite database is created inside the container on the first run,
+and not for example mounted through a volume, if you want your test data to
+persist you must re-use the container after building it.  You can stop and
+start the named container like so:
+
+    docker stop wasa2il-dev-container
+
+and
+
+    docker start wasa2il-dev-container
