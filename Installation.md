@@ -31,7 +31,7 @@ There are multiple ways of running this software
 3. In a command line, run the script initial_setup.py, which should guide you through the rest of the process.
 
 
-### Docker compose ( This is a work in progress )
+### Docker compose ( Might contain some bugs, let us know! )
 1. Install docker and docker-compose
 
 2. Create a `local_settings.py` from our template `local_settings.py-mysql-docker`
