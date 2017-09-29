@@ -1,4 +1,4 @@
-(This page is current as of August 2016)
+(This page is current as of September 2017)
 
 ## The Default Election Process
 
