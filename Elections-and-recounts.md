@@ -13,6 +13,57 @@
    5. A set of `election.models.ElectionResultRow` objects will be created, representing the results
 
 
+## Manual counting
+
+If the cron jobs are disabled, an admin will need to manually trigger the initial count. This is done like so:
+
+    $ manage.py processelections
+    ...
+
+If not all elections are to be processed, giving the election ID as the first argument will limit the count to only that election and no others:
+
+    $ manage.py processelections 123
+    ...
+
+## Temporarily hiding election results
+
+Currently the wasa2il code-base does not directly support hiding election results. However, this can be easily "hacked in" by editing `wasa2il/templates/election/election_view.html` and adding requirements to the various `if` statements that control what is visible and what is not.
+
+An ugly `git diff` example:
+
+    diff --git a/wasa2il/templates/election/election_view.html b/wasa2il/templates/election/election_view.html
+    index a14e966..f3adf12 100644
+    --- a/wasa2il/templates/election/election_view.html
+    +++ b/wasa2il/templates/election/election_view.html
+    @@ -52,7 +52,7 @@
+     {% if election.is_closed %}
+         <div class="alert alert-danger">
+             {% trans "This election is closed." %}
+    -        {% if user_result and election.results_are_ordered %}
+    +        {% if user.is_staff and user_result and election.results_are_ordered %}
+                 <b>{% blocktrans %}You ended up in {{user_result}}. place.{% endblocktrans %}</b>
+             {% endif %}
+         </div>
+    @@ -193,7 +193,7 @@
+                 {% if not election.results_are_ordered %}
+                     <div class="alert alert-info">{% trans 'The voting system used in this election generates a non-ordered list. All winners are in the same place.' %}</div>
+                 {% endif %}
+    -            {% if ordered_candidates %}
+    +            {% if user.is_staff and ordered_candidates %}
+                 <div id="election_candidates_winners" style="margin-top: 1em;">
+                     <ol class="candidates" id="candidates_winners" {% if not election.results_are_ordered %}style="list-style: none; padding-left: 0px;"{% endif %}>
+                     {% for candidate in ordered_candidates %}
+    @@ -236,7 +236,7 @@
+         </div>
+     </div>
+ 
+    -{% if statistics and election.stats_publish_files and election.is_closed %}
+    +{% if user.is_staff and statistics and election.stats_publish_files and election.is_closed %}
+     <div class="row">
+         <p class="stats_downloads" style="text-align: right;">
+             {% trans "Download detailed statistics as:" %}
+
+
 ## Manual recounts
 
 The file [`election/utils.py`](../blob/master/election/utils.py) can be invoked as a stand-alone tool. It can be used to recount ballots from a JSON file using different algorithms, and/or omitting certain candidates.
