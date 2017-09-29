@@ -31,11 +31,11 @@ The list of usernames can be converted into a more human-readable list of real n
     $ manage.py lookup_usernames user1, user2, user3
     ...
 
-(Commas will be ignored, to facilitate copy-pasting directly from the `elections.py` output into the lookup tool)
+(Commas will be ignored, to facilitate copy-pasting directly from the `election/utils.py` output into the lookup tool)
 
 #### Avoiding randomness in recounts
 
-Note that if two users are tied, the libraries used by `election.py` will perform a virtual coin toss to order those candidates. As a result, recounts may randomly change the order of candidates for no other reason than pure chance. It may be worth recounting multiple times to detect when this happens, and manually preserve the order chosen by the first election in such cases.
+Note that if two users are tied, the libraries used by `election/utils.py` will perform a virtual coin toss to order those candidates. As a result, recounts may randomly change the order of candidates for no other reason than pure chance. It may be worth recounting multiple times to detect when this happens, and manually preserve the order chosen by the first election in such cases.
 
 
 ### Supported counting methods
