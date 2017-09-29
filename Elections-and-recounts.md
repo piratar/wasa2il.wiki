@@ -29,7 +29,7 @@ If not all elections are to be processed, giving the election ID as the first ar
 
 Currently the wasa2il code-base does not directly support hiding election results. However, this can be easily "hacked in" by editing `wasa2il/templates/election/election_view.html` and adding requirements to the various `if` statements that control what is visible and what is not.
 
-An ugly `git diff` example:
+An ugly `git diff` example limiting the output to only members of staff:
 
     diff --git a/wasa2il/templates/election/election_view.html b/wasa2il/templates/election/election_view.html
     index a14e966..f3adf12 100644
