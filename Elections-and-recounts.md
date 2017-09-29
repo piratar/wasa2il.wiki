@@ -129,7 +129,7 @@ We can use the included test-data to verify that Schulze will arbitrarily break 
 
 Counting using the condorcet method should however correctly return no results:
 
-    $ python core/elections.py count condorcet test_data/condorcet_cycle.json 
+    $ python election/utils.py count condorcet test_data/condorcet_cycle.json 
     Voting system:
             Condorcet (condorcet)
     
