@@ -4,9 +4,8 @@
 
 ## 0. Breyta lýsingu kosningarinnar til að segja:
 
-    Athugið að þetta er niðurstaða prófkjörskosningar, birt með fyrirvara
-    um að endanlegur framboðslisti geti tekið breytingum við að frambjóðendur
-    lækka sig eða hafni sæti á lista.
+    Athugið, eftirfarandi listi er niðurstaða prófkjörs. Enn á eftir að staðfesta sæti,
+    en þau geta tekið breytingum.
 
 Þetta er gert með því að skrá sig inn á <https://x.piratar.is/admin/>, finna umrædda kosningu og breyta textalýsingu.
 
