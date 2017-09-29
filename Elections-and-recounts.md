@@ -25,6 +25,8 @@ If not all elections are to be processed, giving the election ID as the first ar
     $ manage.py processelections 123
     ...
 
+Hint: The election ID is clearly visible in the URL of the election itself on the web. Easy peasy!
+
 ## Temporarily hiding election results
 
 Currently the wasa2il code-base does not directly support hiding election results. However, this can be easily "hacked in" by editing `wasa2il/templates/election/election_view.html` and adding requirements to the various `if` statements that control what is visible and what is not.
