@@ -46,7 +46,7 @@ við skilyrði að notandi þurfi að vera "staff" til að sjá vissar upplýsin
 
 ## 5. Birta niðurstöður
 
-Þegar búið er að telja allt sem á að telja, má afmá breytingarnar sem voru gerðar á sniðiskjali kosningasíðunnar með git:
+Þegar búið er að telja allt sem á að telja, má afmá breytingarnar sem voru gerðar á sniðiskjali kosningasíðunnar með git. Við það verður niðurstaðan sýnileg öllum.
 
     $ cd ~/wasa2il/wasa2il/templates/election
     $ git checkout election_view.html
