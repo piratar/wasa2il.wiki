@@ -19,7 +19,7 @@ The file [`core/elections.py`](../blob/master/core/elections.py) can be invoked 
 
 An example of the common case, recounting after one or more candidates have withdrawn from the election:
 
-    $ python core/elections.py \
+    $ python election/utils.py \
         -e quitter1 -e quitter2 \
         count schulze /path/to/ballot/data.json
     ...
@@ -44,13 +44,13 @@ At the time of writing, elections.py supports the following voting systems: `sch
 
 Most of these are standard counting methods that you can read about on Wikipedia or elsewhere. The exception is the `stcom` method: it implements the Icelandic pirate party steering committee election system; currently a combination of schulze and plain condorcet (to verify whether the chairperson is unambiguously elected).
 
-### More election.py examples
+### More election/utils.py examples
 
 The built-in help is likely to be more current than this document:
 
-    $ python core/elections.py --help
-    usage: elections.py [-h] [-e EXCLUDE] [--keep-gaps]
-                        operation system filenames [filenames ...]
+    $ python election/utils.py --help
+    usage: utiols.py [-h] [-e EXCLUDE] [--keep-gaps]
+                     operation system filenames [filenames ...]
     
     positional arguments:
       operation             Operation to perform (count)
@@ -65,7 +65,7 @@ The built-in help is likely to be more current than this document:
 
 We can use the included test-data to verify that Schulze will arbitrarily break Condorcet ties/cycles; if you run this a few times you'll get different results each time.
 
-    $ python core/elections.py count schulze test_data/condorcet_cycle.json 
+    $ python election/utils.py count schulze test_data/condorcet_cycle.json 
     Voting system:
             Schulze, Ordered list (schulze)
     
@@ -90,7 +90,7 @@ Counting using the condorcet method should however correctly return no results:
 
 To break the cycle, we can try omitting one candidate:   
 
-    $ python core/elections.py -e Bjorn count condorcet test_data/condorcet_cycle.json 
+    $ python election/utils.py -e Bjorn count condorcet test_data/condorcet_cycle.json 
     Voting system:
             Condorcet (condorcet)
     
