@@ -6,11 +6,11 @@
 2. At another date/time, voting begins and users submit sorted lists of candidates
 3. At the final date/time, voting ends
 4. Someone (an admin or a cron job) invokes `manage.py processelections`:
-   1. `core.models.Elections.process` is invoked
-   2. An instance of `core.elections.BallotCounter` counts the votes
-   3. The same `core.elections.BallotCounter` writes a copy of raw (but anonymized) ballots to a JSON file in the filesystem, the name/path of which are determined by `settings.BALLOT_SAVEFILE_FORMAT`.
+   1. `election.models.Elections.process` is invoked
+   2. An instance of `election.utils.BallotCounter` counts the votes
+   3. The same `election.utils.BallotCounter` writes a copy of raw (but anonymized) ballots to a JSON file in the filesystem, the name/path of which are determined by `settings.BALLOT_SAVEFILE_FORMAT`.
    4. The original ballot data will be deleted from the database
-   5. A set of `core.elections.ElectionResultRow` objects will be created, representing the results
+   5. A set of `election.models.ElectionResultRow` objects will be created, representing the results
 
 
 ## Manual recounts
