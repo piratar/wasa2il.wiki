@@ -15,7 +15,7 @@
 
 ## Manual recounts
 
-The file [`core/elections.py`](../blob/master/core/elections.py) can be invoked as a stand-alone tool and has no Django dependencies. It can be used to recount ballots from a JSON file using different algorithms, and/or omitting certain candidates.
+The file [`election/utils.py`](../blob/master/election/utils.py) can be invoked as a stand-alone tool. It can be used to recount ballots from a JSON file using different algorithms, and/or omitting certain candidates.
 
 An example of the common case, recounting after one or more candidates have withdrawn from the election:
 
@@ -40,7 +40,7 @@ Note that if two users are tied, the libraries used by `election.py` will perfor
 
 ### Supported counting methods
 
-At the time of writing, elections.py supports the following voting systems: `schulze`, `stcom`, `condorcet`, `stv1`, ..., `stv5`, `stv10`
+At the time of writing, `election/utils.py` supports the following voting systems: `schulze`, `stcom`, `condorcet`, `stv1`, ..., `stv5`, `stv10`
 
 Most of these are standard counting methods that you can read about on Wikipedia or elsewhere. The exception is the `stcom` method: it implements the Icelandic pirate party steering committee election system; currently a combination of schulze and plain condorcet (to verify whether the chairperson is unambiguously elected).
 
@@ -49,8 +49,8 @@ Most of these are standard counting methods that you can read about on Wikipedia
 The built-in help is likely to be more current than this document:
 
     $ python election/utils.py --help
-    usage: utiols.py [-h] [-e EXCLUDE] [--keep-gaps]
-                     operation system filenames [filenames ...]
+    usage: utils.py [-h] [-e EXCLUDE] [--keep-gaps]
+                    operation system filenames [filenames ...]
     
     positional arguments:
       operation             Operation to perform (count)
