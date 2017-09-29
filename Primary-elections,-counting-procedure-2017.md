@@ -7,7 +7,7 @@
     Athugið, eftirfarandi listi er niðurstaða prófkjörs. Enn á eftir að staðfesta sæti,
     en þau geta tekið breytingum.
 
-Þetta er gert með því að skrá sig inn á <https://x.piratar.is/admin/>, finna umrædda kosningu og breyta textalýsingu.
+Þetta er gert með því að skrá sig inn á <https://x.piratar.is/admin/>, finna umrædda kosningu og breyta textalýsingu. Ef verið er að telja í mörgum kosningum mun þurfa að gera þetta nokkrum sinnum.
 
 
 ## 1. Aðgangur að vél og kosningakerfi
@@ -41,7 +41,7 @@ við skilyrði að notandi þurfi að vera "staff" til að sjá vissar upplýsin
     $ . ../virtualenv/bin/activate
     $ ./manage.py processelections 12345
 
-Í stað 12345 þarf að finna ID kosninganna sem um ræðir. Þetta sést glögglega í vefslóð hverrar kosningar á x.piratar.is.
+Í stað 12345 þarf að finna ID kosninganna sem um ræðir. Þetta sést glögglega í vefslóð hverrar kosningar á x.piratar.is. Síðasta skipunin er endurtekin fyrir hverja kosningu sem þarfnast talningar.
 
 
 ## 5. Birta niðurstöður
