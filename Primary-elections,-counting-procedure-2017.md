@@ -1,5 +1,7 @@
 (Sorry, this page is in Icelandic because Icelandic Pirates are Icelandic!)
 
+See also: [Elections and Recounts](Elections-and-recounts)
+
 # Talningarleiðbeiningar!
 
 ## 0. Breyta lýsingu kosningarinnar til að segja:
