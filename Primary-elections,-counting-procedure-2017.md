@@ -16,6 +16,9 @@ See also: [Elections and Recounts](Elections-and-recounts)
 
     $ ssh member.piratar.is
     $ sudo su - wasa2il
+    $ screen -r -x talning
+
+Síðasta skipun opnar sameiginlega "skel" þannig að ábyrgðarmaður talningar geti fylgst með vinnunni.
 
 
 ## 2. Bera saman hvort kóði í keyrslu sé eins og á að vera
