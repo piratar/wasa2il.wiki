@@ -49,6 +49,7 @@ við skilyrði að notandi þurfi að vera "staff" til að sjá vissar upplýsin
 
 Þetta er gert með því að skrá sig inn á <https://x.piratar.is/admin/>, finna umrædda kosningu og breyta textalýsingu. Ef verið er að telja í mörgum kosningum mun þurfa að gera þetta nokkrum sinnum.
 
+Um leið er réttast að fjarlægja leiðbeiningar um hvernig skuli kjósa, enda eiga þær ekki við lengur.
 
 ## 6. Birta niðurstöður
 
