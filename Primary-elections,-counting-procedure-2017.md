@@ -15,10 +15,11 @@ See also: [Elections and Recounts](Elections-and-recounts)
 ## 1. Aðgangur að vél og kosningakerfi
 
     $ ssh member.piratar.is
+    $ chmod go+rw $(tty)
     $ sudo su - wasa2il
     $ screen -r -x talning
 
-Síðasta skipun opnar sameiginlega "skel" þannig að ábyrgðarmaður talningar geti fylgst með vinnunni.
+Skipanir 2 og 4 opna sameiginlega "skel" þannig að ábyrgðarmaður talningar geti fylgst með vinnunni.
 
 
 ## 2. Bera saman hvort kóði í keyrslu sé eins og á að vera
