@@ -94,6 +94,11 @@ Hér ætti `git diff` ekki að sýna neinar breytingar.
 
 Loks er endurtalið samkvæmt þeim leiðbeiningum sem koma fram hér: [Elections and Recounts](Elections-and-recounts)
 
+    $ cd ~/wasa2il
+    $ . ../virtualenv/bin/activate
+    $ ./election/utils.py -e user1 -e user2 count schulze ../elections/file.json
+    ...
+
 JSON skrár með kjörseðlum eru í `~wasa2il/elections/` og heita nokkuð augljósum nöfnum.
 
 Finna þarf notendanöfn þeirra sem hafa sagt sig af lista, sem er best gert með því að skoða kosninguna sjálfa á vefnum og vefslóðirnar sem þar eru að finna, en nafn hvers frambjóðanda er hlekkur á profile síðu, hlekkurinni inniheldur notendanafnið.
