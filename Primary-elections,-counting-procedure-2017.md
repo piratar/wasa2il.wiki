@@ -58,3 +58,38 @@ Um leið er réttast að fjarlægja leiðbeiningar um hvernig skuli kjósa, enda
     $ cd ~/wasa2il/wasa2il/templates/election
     $ git checkout election_view.html
 
+
+----------------------------------------------------------------------------------------------------------------
+# Endurtalningar
+
+## 1. Aðgangur að vél og kosningakerfi
+
+    $ ssh member.piratar.is
+    $ sudo chown wasa2il $(tty)
+    $ sudo su - wasa2il
+    $ screen -r -x talning
+
+Skipanir 2-4 opna sameiginlega "skel" sem notandinn wasa2il, þannig að ábyrgðarmaður talningar geti fylgst með vinnunni.
+
+## 2. Bera saman hvort kóði í keyrslu sé eins og á að vera
+
+    $ cd ~/wasa2il
+    $ git fetch origin master
+    $ git diff FETCH_HEAD
+
+Hér ætti `git diff` ekki að sýna neinar breytingar.
+
+## 3. Laga galla í talningarkóða
+
+    $ fit fetch origin
+    $ git log -1 origin/BjarniRunar-election-utils-patch-1 |head 
+
+Þar ætti að vera breyting með númeri `fa2caa35cdf768ec698a2de070169dff30e0a4b4` og skýringu "Make election/util.py not depend on Django". Skoðum breytinguna (hún sleppir einni import skipun þegar `election/utils.py` er notuð sem sjálfstæða skipun) og virkjum hana svo í okkar kóða:
+
+    $ git show fa2caa35cdf768ec698a2de070169dff30e0a4b4
+    $ git cherry-pick fa2caa35cdf768ec698a2de070169dff30e0a4b4
+
+
+## 4. Endurtelja
+
+Loks er endurtalið samkvæmt þeim leiðbeiningum sem koma fram hér: [Elections and Recounts](Elections-and-recounts)
