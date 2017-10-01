@@ -96,7 +96,7 @@ Loks er endurtalið samkvæmt þeim leiðbeiningum sem koma fram hér: [Election
 
     $ cd ~/wasa2il
     $ . ../virtualenv/bin/activate
-    $ ./election/utils.py -e user1 -e user2 count schulze ../elections/file.json
+    $ python election/utils.py -e user1 -e user2 count schulze ../elections/file.json
     ...
 
 JSON skrár með kjörseðlum eru í `~wasa2il/elections/` og heita nokkuð augljósum nöfnum.
