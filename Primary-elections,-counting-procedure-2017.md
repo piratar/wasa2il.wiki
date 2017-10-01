@@ -99,6 +99,6 @@ Loks er endurtalið samkvæmt þeim leiðbeiningum sem koma fram hér: [Election
     $ python election/utils.py -e user1 -e user2 count schulze ../elections/file.json
     ...
 
-JSON skrár með kjörseðlum eru í `~wasa2il/elections/` og heita nokkuð augljósum nöfnum.
+JSON skrár með atkvæðum (ónafngreinanlegum) eru í `~wasa2il/elections/` og heita nokkuð augljósum nöfnum.
 
 Finna þarf notendanöfn þeirra sem hafa sagt sig af lista, sem er best gert með því að skoða kosninguna sjálfa á vefnum og vefslóðirnar sem þar eru að finna, en nafn hvers frambjóðanda er hlekkur á profile síðu, hlekkurinni inniheldur notendanafnið.
