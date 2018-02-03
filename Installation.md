@@ -34,23 +34,19 @@ There are multiple ways of running this software
 ### Docker compose ( Might contain some bugs, let us know! )
 1. Install docker and docker-compose
 
-2. Create a `local_settings.py` from our template `local_settings.py-mysql-docker`
+1. Build it by issuing:   `docker-compose up`
 
-  `cp wasa2il/local_settings.py-mysql-docker wasa2il/local_settings.py`
-
-3. Build it by issuing:   `docker-compose up`
-
-4. Then migrate the database: (you might need to run it **twice**)
+1. Then migrate the database: (you might need to run it **twice**)
  
     `docker-compose run wasaweb python manage.py migrate`
 
-5. You also might need to create a superuser
+1. You also might need to create a superuser
 
   `docker-compose run wasaweb python manage.py createsuperuser `
 
-6. If you want some test data to be created for you:
+1. If you want some test data to be created for you:
 
-  `docker-compose run wasaweb python manage.py loaddata default_data/dump.json`
+  `docker-compose run wasaweb python manage.py load_fake_data`
 
   default superuser pirate:pirate
 
