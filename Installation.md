@@ -10,9 +10,9 @@ There are multiple ways of running this software
 
   `source venv/bin/activate`
 
-2. Install django and requirements
+2. Install django and requirements with the **install script**
 
-  `venv/bin/python initial_setup.py --venv`
+  `python initial_setup.py --venv`
 
 3. Optional: For more fake data run:
 
