@@ -42,15 +42,15 @@ There are multiple ways of running this software
 
 1. You also might need to create a superuser
 
-  `docker-compose run wasaweb python manage.py createsuperuser `
+   `docker-compose run wasaweb python manage.py createsuperuser `
 
 1. If you want some test data to be created for you:
 
-  `docker-compose run wasaweb python manage.py load_fake_data`
+   `docker-compose run wasaweb python manage.py load_fake_data`
 
-  default superuser pirate:pirate
+  default superuser **pirate:pirate**
 
-  users u1:asdf & u2:asdf
+  users **u1:asdf** & **u2:asdf**
 
 
 ### Docker (without compose)
