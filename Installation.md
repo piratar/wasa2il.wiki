@@ -1,3 +1,5 @@
+**WARNING** - This Wiki might be out of date!
+
 There are multiple ways of running this software
 
 ### Virtual environment - ( Recommended )
